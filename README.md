@@ -10,6 +10,10 @@ This project uses basic Python concepts such as lists, dictionaries, loops, sets
 
 https://onlinegdb.com/FTA1s9zVs
 
+🎥 Explanation Video
+
+https://drive.google.com/drive/folders/1XjIYlTmsjSk5LttCOYBbs7kKoAD8OIvq?usp=drive_link
+
 🎯 Features
 
 Add Inventory Items: Enter item names, categories, and quantities.
