@@ -112,6 +112,11 @@ End of report message.
 
 Through this project, I learned how to store and manage inventory data using lists and dictionaries. I also learned how to calculate quantities, identify the highest and lowest values, remove duplicate categories using sets, and sort data using Python functions.
 
+📸 Output Screenshots
+<img width="1917" height="1025" alt="image" src="https://github.com/user-attachments/assets/7b996b99-d32b-4247-bb70-90a931bd42d0" />
+<img width="1917" height="967" alt="image" src="https://github.com/user-attachments/assets/07eed088-5f38-4a97-afa8-1cb1c1903b89" />
+
+
 👩‍💻 Author
 
 Prachi Kukadiya
