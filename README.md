@@ -7,6 +7,7 @@ The Inventory List Analyzer is a Python-based project that helps users manage an
 This project uses basic Python concepts such as lists, dictionaries, loops, sets, functions like max(), min(), sorted(), and lambda expressions.
 
 🔗 Live Link
+
 https://onlinegdb.com/FTA1s9zVs
 
 🎯 Features
